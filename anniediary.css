@@ -11,10 +11,10 @@ html.wom-luna .anniediary{--c:#fff;}
 
 .anniepages .t{position:relative;top:20px;flex-shrink:0;margin:0 0 90px;color:#64676C;font-family:'Ballet',cursive;font-size:60px;letter-spacing:2px;text-align:center;filter:drop-shadow(0 0 4px #4C585C);}
 
-.anniepages .l{flex:1;min-height:0;padding:0 10px 0 4px;overflow-y:auto;scrollbar-width:none;}
+.anniepages .l{flex:1;min-height:0;display:flex;flex-direction:column;padding:0 10px 0 4px;overflow-y:auto;scrollbar-width:none;}
 .anniepages .l::-webkit-scrollbar{display:none;}
 
-.anniepages .e{display:flex;align-items:baseline;gap:6px;margin:0 0 7px;font-family:'fanlste',sans-serif;font-size:12px;line-height:1.4;letter-spacing:.5px;}
+.anniepages .e{flex:0 0 auto;display:flex;align-items:baseline;gap:6px;margin:0 0 7px;font-family:'fanlste',sans-serif;font-size:12px;line-height:1.4;letter-spacing:.5px;}
 .anniepages .e span{flex:1;display:flex;align-items:baseline;gap:6px;}
 .anniepages .e span::after{content:"";flex:1;height:1px;background:linear-gradient(to left,#8E8578,transparent);transform:translateY(-3px);}
 

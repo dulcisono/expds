@@ -1,36 +1,36 @@
-.anniediary{position:relative;background-color:transparent;width:486px;height:626px;margin:30px;background-image:url("https://i.imgur.com/zC9qGq5.png");}
-
+.anniediary{--c:#64676C;position:relative;width:486px;height:626px;margin:30px;background-image:url("https://2img.net/i.imgur.com/zC9qGq5.png");}
+html.wom-luna .anniediary{--c:#fff;}
 .anniediary *{box-sizing:border-box;}
-
 .anniediary input{display:none;}
 
 .anniepages .p1,
-.anniepages .p2{position:absolute;top:100px;left:90px;right:90px;bottom:150px;display:flex;flex-direction:column;opacity:0;pointer-events:none;transition:opacity .5s ease;}
+.anniepages .p2{position:absolute;inset:120px 90px 190px;display:flex;flex-direction:column;opacity:0;pointer-events:none;transition:opacity .5s ease;}
 
 #diary:checked ~ .anniepages .p1,
 #words:checked ~ .anniepages .p2{opacity:1;pointer-events:auto;}
 
-.anniepages .t{flex-shrink:0;margin:0 0 14px;color:#64676C;font-family:'Ballet', cursive;font-size:60px;letter-spacing:2px;text-align:center;}
+.anniepages .t{position:relative;top:20px;flex-shrink:0;margin:0 0 90px;color:#64676C;font-family:'Ballet',cursive;font-size:60px;letter-spacing:2px;text-align:center;filter:drop-shadow(0 0 4px #4C585C);}
 
-.anniepages .l{flex:1;min-height:0;padding:0 10px 0 4px;overflow-y:auto;scrollbar-width:none;scrollbar-color:transparent transparent;}
+.anniepages .l{flex:1;min-height:0;padding:0 10px 0 4px;overflow-y:auto;scrollbar-width:none;}
+.anniepages .l::-webkit-scrollbar{display:none;}
 
-.anniepages .l::-webkit-scrollbar{width:0;display:none;}
-
-.anniepages .e{display:flex;align-items:baseline;gap:6px;margin:0 0 7px;color:#3E5A8C;font-family:'Noto Serif Sinhala', serif;font-size:11px;line-height:1.4;letter-spacing:.5px;}
-
+.anniepages .e{display:flex;align-items:baseline;gap:6px;margin:0 0 7px;font-family:'fanlste',sans-serif;font-size:12px;line-height:1.4;letter-spacing:.5px;}
 .anniepages .e span{flex:1;display:flex;align-items:baseline;gap:6px;}
+.anniepages .e span::after{content:"";flex:1;height:1px;background:linear-gradient(to left,#8E8578,transparent);transform:translateY(-3px);}
 
-.anniepages .e span::after{content:"";flex:1;border-bottom:1px solid #64676C;transform:translateY(-3px);}
+.anniediary .anniepages .e,
+.anniediary .anniepages .e span,
+.anniediary .anniepages .e b,
+.anniediary .anniepages .e :is(a,a:link,a:visited,a:hover,a:active){color:var(--c) !important;-webkit-text-fill-color:var(--c) !important;text-decoration:none !important;}
 
-.anniepages .e b{font-weight:400;color:#3E5A8C;font-size:10px;}
+.anniediary .anniepages .e b{font-weight:300;font-size:inherit;}
 
-.annienav{position:absolute;bottom:60px;left:50%;transform:translateX(-50%);z-index:5;display:flex;gap:12px;opacity:1;transition:opacity .5s ease;}
+.annienav{position:absolute;bottom:150px;left:50%;transform:translateX(-50%);z-index:5;display:flex;}
 
-.annienav label{width:20px;height:20px;display:none;align-items:center;justify-content:center;border:1px solid #3E5A8C;color:#c2c2c2;font-family:serif;font-size:12px;line-height:1;cursor:pointer;transition:background .3s ease;}
-
-.annienav label:hover{background:#3E5A8C;}
+.annienav label{display:none;white-space:nowrap;color:#64676C;font-family:'fanlste',sans-serif;font-size:12px;line-height:1.2;letter-spacing:1px;cursor:pointer;filter:drop-shadow(0 0 4px #4C585C);}
+.annienav label i{display:inline-block;vertical-align:middle;font-size:18px;font-style:normal !important;line-height:1;}
+.annienav label[for="words"] i{margin-left:4px;}
+.annienav label[for="diary"] i{margin-right:4px;}
 
 #diary:checked ~ .annienav label[for="words"],
-#words:checked ~ .annienav label[for="diary"]{display:flex;}
-
-.annienav label i{font-style:normal!important;line-height:1;}
+#words:checked ~ .annienav label[for="diary"]{display:block;}
